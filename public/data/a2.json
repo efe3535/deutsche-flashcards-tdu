@@ -1,0 +1,2026 @@
+[
+  {
+    "front": "abbiegen",
+    "back": "sapmak, dönmek (yol)"
+  },
+  {
+    "front": "abfahren",
+    "back": "hareket etmek, kalkmak"
+  },
+  {
+    "front": "der Abfall",
+    "back": "çöp, atık"
+  },
+  {
+    "front": "abheben",
+    "back": "para çekmek (bankadan), havalanmak (uçak)"
+  },
+  {
+    "front": "abmachen",
+    "back": "anlaşmak, kararlaştırmak; sökmek, çıkarmak"
+  },
+  {
+    "front": "abnehmen",
+    "back": "kilo vermek, azalmak, çıkarmak (Hut)"
+  },
+  {
+    "front": "abtrocknen",
+    "back": "kurutmak"
+  },
+  {
+    "front": "abwischen",
+    "back": "paspas yapmak, silmek"
+  },
+  {
+    "front": "anders",
+    "back": "farklı, başka"
+  },
+  {
+    "front": "angenehm",
+    "back": "hoş, güzel, rahat, keyifli"
+  },
+  {
+    "front": "die Angestellte",
+    "back": "kadın çalışan, memure"
+  },
+  {
+    "front": "anmachen",
+    "back": "açmak, yakmak"
+  },
+  {
+    "front": "anprobieren",
+    "back": "denemek (kıyafet)"
+  },
+  {
+    "front": "anwesend",
+    "back": "mevcut, hazır, bulunan"
+  },
+  {
+    "front": "die Anzahl",
+    "back": "sayı, miktar"
+  },
+  {
+    "front": "aufgeregt",
+    "back": "heyecanlı, telaşlı"
+  },
+  {
+    "front": "aufhören",
+    "back": "bırakmak, sona erdirmek"
+  },
+  {
+    "front": "aufladen",
+    "back": "şarj etmek, yüklemek"
+  },
+  {
+    "front": "aufpassen",
+    "back": "dikkat etmek, bakmak (birine/bir şeye)"
+  },
+  {
+    "front": "aufregen",
+    "back": "heyecanlandırmak, sinirlendirmek"
+  },
+  {
+    "front": "aufschreiben",
+    "back": "yazmak, not etmek"
+  },
+  {
+    "front": "aufwachsen",
+    "back": "büyümek, yetişmek (bir yerde, bir ortamda)"
+  },
+  {
+    "front": "der Ausdruck",
+    "back": "ifade, tabir; (bilgisayar) çıktı"
+  },
+  {
+    "front": "der Ausflug",
+    "back": "gezi"
+  },
+  {
+    "front": "der Ausgang",
+    "back": "çıkış"
+  },
+  {
+    "front": "ausleihen",
+    "back": "ödünç almak, kiralamak"
+  },
+  {
+    "front": "ausmachen",
+    "back": "kapatmak, söndürmek"
+  },
+  {
+    "front": "aussehen",
+    "back": "görünmek"
+  },
+  {
+    "front": "die Aussprache",
+    "back": "telaffuz; (açık) konuşma, tartışma"
+  },
+  {
+    "front": "aussprechen",
+    "back": "telaffuz etmek; ifade etmek; (sich) konuşmak, dertleşmek"
+  },
+  {
+    "front": "aussuchen",
+    "back": "arayıp seçmek"
+  },
+  {
+    "front": "baden",
+    "back": "banyo yapmak, yüzmek"
+  },
+  {
+    "front": "bar",
+    "back": "nakit"
+  },
+  {
+    "front": "der Bart",
+    "back": "sakal"
+  },
+  {
+    "front": "basteln",
+    "back": "el işi yapmak, bir şeyler yapmak"
+  },
+  {
+    "front": "der Bau",
+    "back": "inşaat, yapı; (hayvan) yuva"
+  },
+  {
+    "front": "bedienen",
+    "back": "hizmet etmek, servis yapmak"
+  },
+  {
+    "front": "begegnen",
+    "back": "rastlamak, karşılaşmak"
+  },
+  {
+    "front": "behalten",
+    "back": "korumak, saklamak"
+  },
+  {
+    "front": "beide",
+    "back": "her ikisi"
+  },
+  {
+    "front": "beißen",
+    "back": "ısırmak, sokmak"
+  },
+  {
+    "front": "bemerken",
+    "back": "fark etmek, algılamak"
+  },
+  {
+    "front": "benötigen",
+    "back": "ihtiyacı olmak"
+  },
+  {
+    "front": "bequem",
+    "back": "rahat"
+  },
+  {
+    "front": "beschreiben",
+    "back": "tasvir etmek, tanımlamak"
+  },
+  {
+    "front": "besetzt",
+    "back": "meşgul, dolu"
+  },
+  {
+    "front": "besichtigen",
+    "back": "gezmek, ziyaret etmek"
+  },
+  {
+    "front": "besitzen",
+    "back": "sahip olmak"
+  },
+  {
+    "front": "besonders",
+    "back": "özellikle"
+  },
+  {
+    "front": "bestellen",
+    "back": "sipariş etmek"
+  },
+  {
+    "front": "bewegen",
+    "back": "hareket etmek, hareket ettirmek"
+  },
+  {
+    "front": "die Bewerbung",
+    "back": "başvuru, müracaat (iş, okul vb.)"
+  },
+  {
+    "front": "die Beziehung",
+    "back": "ilişki, bağlantı, münasebet"
+  },
+  {
+    "front": "bieten",
+    "back": "sunmak, teklif etmek"
+  },
+  {
+    "front": "brechen",
+    "back": "kırmak"
+  },
+  {
+    "front": "breit",
+    "back": "geniş"
+  },
+  {
+    "front": "bügeln",
+    "back": "ütülemek"
+  },
+  {
+    "front": "die Couch",
+    "back": "kanepe"
+  },
+  {
+    "front": "dabei",
+    "back": "yanında, bu esnada, bununla birlikte; (olmak üzere) ...-iken"
+  },
+  {
+    "front": "das Apartment",
+    "back": "apartman dairesi"
+  },
+  {
+    "front": "das Ausland",
+    "back": "yurt dışı"
+  },
+  {
+    "front": "das Bargeld",
+    "back": "nakit para"
+  },
+  {
+    "front": "das Blut",
+    "back": "kan"
+  },
+  {
+    "front": "das Duschgel",
+    "back": "duş jeli"
+  },
+  {
+    "front": "das Ende",
+    "back": "son, bitiş"
+  },
+  {
+    "front": "das Erdgeschoss",
+    "back": "zemin kat"
+  },
+  {
+    "front": "das Feld",
+    "back": "tarla, alan, saha"
+  },
+  {
+    "front": "das Festival",
+    "back": "festival"
+  },
+  {
+    "front": "das Fieber",
+    "back": "ateş"
+  },
+  {
+    "front": "das Gepäck",
+    "back": "bagaj, eşya"
+  },
+  {
+    "front": "das Gerät",
+    "back": "cihaz, alet"
+  },
+  {
+    "front": "das Geschirr",
+    "back": "kap kacak, bulaşık"
+  },
+  {
+    "front": "das Gesetz",
+    "back": "yasa, kanun"
+  },
+  {
+    "front": "das Gewicht",
+    "back": "ağırlık, kilo"
+  },
+  {
+    "front": "das Gleis",
+    "back": "ray"
+  },
+  {
+    "front": "das Glück",
+    "back": "şans, mutluluk"
+  },
+  {
+    "front": "das Hochhaus",
+    "back": "gökdelen"
+  },
+  {
+    "front": "das Holz",
+    "back": "ahşap, tahta"
+  },
+  {
+    "front": "das Kaffeehaus",
+    "back": "kafe, kahvehane"
+  },
+  {
+    "front": "das Kaufhaus",
+    "back": "büyük mağaza"
+  },
+  {
+    "front": "das Kleidergeschäft",
+    "back": "giyim mağazası"
+  },
+  {
+    "front": "das Konzert",
+    "back": "konser"
+  },
+  {
+    "front": "das Medikament",
+    "back": "ilaç"
+  },
+  {
+    "front": "das Motorrad",
+    "back": "motosiklet"
+  },
+  {
+    "front": "das Münzgeld",
+    "back": "bozuk para"
+  },
+  {
+    "front": "das Netz",
+    "back": "ağ, internet"
+  },
+  {
+    "front": "das Parfüm",
+    "back": "parfüm"
+  },
+  {
+    "front": "das Passwort",
+    "back": "şifre, parola"
+  },
+  {
+    "front": "das Pflaster",
+    "back": "yara bandı"
+  },
+  {
+    "front": "das Plakat",
+    "back": "afiş, poster"
+  },
+  {
+    "front": "das Produkt",
+    "back": "ürün"
+  },
+  {
+    "front": "das Programm",
+    "back": "program"
+  },
+  {
+    "front": "das Rathaus",
+    "back": "belediye binası"
+  },
+  {
+    "front": "das Rezept",
+    "back": "reçete"
+  },
+  {
+    "front": "das Semester",
+    "back": "dönem, sömestr"
+  },
+  {
+    "front": "das Seminar",
+    "back": "seminer"
+  },
+  {
+    "front": "das Souvenir",
+    "back": "hediyelik eşya"
+  },
+  {
+    "front": "das Studium",
+    "back": "yüksek öğrenim, üniversite eğitimi"
+  },
+  {
+    "front": "das Sweatshirt",
+    "back": "kapüşonlu kazak, sweatshirt"
+  },
+  {
+    "front": "das Trinkgeld",
+    "back": "bahşiş"
+  },
+  {
+    "front": "das Tuch",
+    "back": "boyun atkısı, fular, bez"
+  },
+  {
+    "front": "das Wechselgeld",
+    "back": "para üstü"
+  },
+  {
+    "front": "das WLAN",
+    "back": "kablosuz internet"
+  },
+  {
+    "front": "das Zelt",
+    "back": "çadır"
+  },
+  {
+    "front": "das Zentrum",
+    "back": "merkez"
+  },
+  {
+    "front": "das Ziel",
+    "back": "hedef, amaç, varış noktası"
+  },
+  {
+    "front": "dauern",
+    "back": "sürmek, devam etmek"
+  },
+  {
+    "front": "dazu",
+    "back": "buna, bunun için, bunun yanında, ayrıca"
+  },
+  {
+    "front": "der Abschluss",
+    "back": "mezuniyet, bitirme"
+  },
+  {
+    "front": "der Absender",
+    "back": "gönderen"
+  },
+  {
+    "front": "der Akku",
+    "back": "akü, pil"
+  },
+  {
+    "front": "der Anfang",
+    "back": "başlangıç"
+  },
+  {
+    "front": "der Anruf",
+    "back": "arama (telefon)"
+  },
+  {
+    "front": "der Anzug",
+    "back": "takım elbise"
+  },
+  {
+    "front": "der Aufzug",
+    "back": "asansör"
+  },
+  {
+    "front": "der Automat",
+    "back": "otomat, bankamatik"
+  },
+  {
+    "front": "der Badeanzug",
+    "back": "kadın mayosu"
+  },
+  {
+    "front": "der Badeurlaub",
+    "back": "deniz tatili"
+  },
+  {
+    "front": "der Besucher",
+    "back": "ziyaretçi"
+  },
+  {
+    "front": "der Betreff",
+    "back": "konu"
+  },
+  {
+    "front": "der Biergarten",
+    "back": "bira bahçesi"
+  },
+  {
+    "front": "der Bikini",
+    "back": "bikini"
+  },
+  {
+    "front": "der Blick",
+    "back": "manzara, bakış"
+  },
+  {
+    "front": "der Buchladen",
+    "back": "kitapçı"
+  },
+  {
+    "front": "der Campingurlaub",
+    "back": "kamp tatili"
+  },
+  {
+    "front": "der Drucker",
+    "back": "yazıcı"
+  },
+  {
+    "front": "der Ehemann",
+    "back": "koca, eş (erkek)"
+  },
+  {
+    "front": "der Eintritt",
+    "back": "giriş (ücreti)"
+  },
+  {
+    "front": "der Empfänger",
+    "back": "alıcı"
+  },
+  {
+    "front": "der Erwachsene",
+    "back": "yetişkin"
+  },
+  {
+    "front": "der Fehler",
+    "back": "hata"
+  },
+  {
+    "front": "der Gast",
+    "back": "misafir, konuk"
+  },
+  {
+    "front": "der Geruch",
+    "back": "koku"
+  },
+  {
+    "front": "der Grund",
+    "back": "sebep, neden"
+  },
+  {
+    "front": "der Hafen",
+    "back": "liman"
+  },
+  {
+    "front": "der Hausmeister",
+    "back": "kapıcı, bina görevlisi"
+  },
+  {
+    "front": "der Hut",
+    "back": "şapka"
+  },
+  {
+    "front": "der Job",
+    "back": "iş"
+  },
+  {
+    "front": "der Journalist",
+    "back": "gazeteci (erkek)"
+  },
+  {
+    "front": "der Kindergarten",
+    "back": "anaokulu"
+  },
+  {
+    "front": "der Kofferraum",
+    "back": "bagaj (araba)"
+  },
+  {
+    "front": "der Kontakt",
+    "back": "iletişim, temas"
+  },
+  {
+    "front": "der Lebenslauf",
+    "back": "özgeçmiş, CV"
+  },
+  {
+    "front": "der Mitarbeiter",
+    "back": "çalışan, personel"
+  },
+  {
+    "front": "der Norden",
+    "back": "kuzey"
+  },
+  {
+    "front": "der Ordner",
+    "back": "dosya, klasör"
+  },
+  {
+    "front": "der Osten",
+    "back": "doğu"
+  },
+  {
+    "front": "der Regenschirm",
+    "back": "şemsiye"
+  },
+  {
+    "front": "der Reiseführer",
+    "back": "gezi rehberi"
+  },
+  {
+    "front": "der Schauspieler",
+    "back": "oyuncu, aktör"
+  },
+  {
+    "front": "der Schlafsack",
+    "back": "uyku tulumu"
+  },
+  {
+    "front": "der Schnupfen",
+    "back": "nezle"
+  },
+  {
+    "front": "der See",
+    "back": "göl"
+  },
+  {
+    "front": "der Shop",
+    "back": "dükkan, mağaza"
+  },
+  {
+    "front": "der Spaziergang",
+    "back": "gezinti, yürüyüş"
+  },
+  {
+    "front": "der Stadturlaub",
+    "back": "şehir tatili"
+  },
+  {
+    "front": "der Star",
+    "back": "yıldız"
+  },
+  {
+    "front": "der Start",
+    "back": "başlangıç"
+  },
+  {
+    "front": "der Stiefel",
+    "back": "çizme"
+  },
+  {
+    "front": "der Stock",
+    "back": "bina katı"
+  },
+  {
+    "front": "der Stress",
+    "back": "stres"
+  },
+  {
+    "front": "der Süden",
+    "back": "güney"
+  },
+  {
+    "front": "der Tipp",
+    "back": "ipucu, öğüt"
+  },
+  {
+    "front": "der Traum",
+    "back": "hayal, rüya"
+  },
+  {
+    "front": "der Treffpunkt",
+    "back": "buluşma noktası"
+  },
+  {
+    "front": "der Turm",
+    "back": "kule"
+  },
+  {
+    "front": "der Umzug",
+    "back": "taşınma"
+  },
+  {
+    "front": "der Unsinn",
+    "back": "saçmalık, anlamsızlık"
+  },
+  {
+    "front": "der Unterricht",
+    "back": "ders, öğretim"
+  },
+  {
+    "front": "der Unterschied",
+    "back": "fark, ayrım"
+  },
+  {
+    "front": "der USB-Stick",
+    "back": "USB bellek, flaş bellek"
+  },
+  {
+    "front": "der Vermieter",
+    "back": "ev sahibi (kiraya veren)"
+  },
+  {
+    "front": "der Verwandte",
+    "back": "akraba"
+  },
+  {
+    "front": "der Vorhang",
+    "back": "perde"
+  },
+  {
+    "front": "der Vorschlag",
+    "back": "teklif, öneri"
+  },
+  {
+    "front": "der Vorteil",
+    "back": "avantaj, fayda, yarar"
+  },
+  {
+    "front": "der Weihnachtsmarkt",
+    "back": "Noel pazarı"
+  },
+  {
+    "front": "der Wetterbericht",
+    "back": "hava durumu raporu"
+  },
+  {
+    "front": "der Zahnarzt",
+    "back": "diş hekimi"
+  },
+  {
+    "front": "deutlich",
+    "back": "açık, net, belirgin"
+  },
+  {
+    "front": "die Abfahrt",
+    "back": "kalkış"
+  },
+  {
+    "front": "die Achtung",
+    "back": "dikkat"
+  },
+  {
+    "front": "die Ankunft",
+    "back": "varış, geliş"
+  },
+  {
+    "front": "die Anmeldung",
+    "back": "kayıt"
+  },
+  {
+    "front": "die Anrede",
+    "back": "hitap"
+  },
+  {
+    "front": "die Apotheke",
+    "back": "eczane"
+  },
+  {
+    "front": "die Aufgabe",
+    "back": "görev, ödev"
+  },
+  {
+    "front": "die Ausnahme",
+    "back": "istisna, kural dışı durum"
+  },
+  {
+    "front": "die Autobahn",
+    "back": "otoyol"
+  },
+  {
+    "front": "die Badehose",
+    "back": "erkek mayosu"
+  },
+  {
+    "front": "die Bestellung",
+    "back": "sipariş"
+  },
+  {
+    "front": "die Bluse",
+    "back": "bluz"
+  },
+  {
+    "front": "die Brücke",
+    "back": "köprü"
+  },
+  {
+    "front": "die Diskussion",
+    "back": "tartışma, müzakere"
+  },
+  {
+    "front": "die Ehefrau",
+    "back": "karı, eş (kadın)"
+  },
+  {
+    "front": "die Fahrradtour",
+    "back": "bisiklet turu"
+  },
+  {
+    "front": "die Feier",
+    "back": "kutlama, parti"
+  },
+  {
+    "front": "die Folge",
+    "back": "sonuç, netice, (dizi) bölüm"
+  },
+  {
+    "front": "die Geige",
+    "back": "keman"
+  },
+  {
+    "front": "die Gewohnheit",
+    "back": "alışkanlık"
+  },
+  {
+    "front": "die Grenze",
+    "back": "sınır"
+  },
+  {
+    "front": "die Größe",
+    "back": "boy, beden, büyüklük"
+  },
+  {
+    "front": "die Handwerkerin",
+    "back": "zanaatkar (kadın)"
+  },
+  {
+    "front": "die Hauptstadt",
+    "back": "başkent"
+  },
+  {
+    "front": "die Hitze",
+    "back": "aşırı sıcaklık"
+  },
+  {
+    "front": "die Homepage",
+    "back": "ana sayfa"
+  },
+  {
+    "front": "die Jugendherberge",
+    "back": "gençlik hosteli"
+  },
+  {
+    "front": "die Kindheit",
+    "back": "çocukluk"
+  },
+  {
+    "front": "die Kirche",
+    "back": "kilise"
+  },
+  {
+    "front": "die Klamotten",
+    "back": "üst baş, kıyafetler (konuşma dili)"
+  },
+  {
+    "front": "die Kneipe",
+    "back": "meyhane, pub"
+  },
+  {
+    "front": "die Kontonummer",
+    "back": "hesap numarası"
+  },
+  {
+    "front": "die Konzertkarte",
+    "back": "konser bileti"
+  },
+  {
+    "front": "die Kraft",
+    "back": "güç, kuvvet, enerji; (iş) gücü"
+  },
+  {
+    "front": "die Krawatte",
+    "back": "kravat"
+  },
+  {
+    "front": "die Kreditkarte",
+    "back": "kredi kartı"
+  },
+  {
+    "front": "die Kultur",
+    "back": "kültür"
+  },
+  {
+    "front": "die Kunst",
+    "back": "sanat"
+  },
+  {
+    "front": "die Landschaft",
+    "back": "manzara, arazi"
+  },
+  {
+    "front": "die Liste",
+    "back": "liste"
+  },
+  {
+    "front": "die Lüge",
+    "back": "yalan"
+  },
+  {
+    "front": "die Mechanikerin",
+    "back": "teknisyen (kadın)"
+  },
+  {
+    "front": "die Mensa",
+    "back": "yemekhane"
+  },
+  {
+    "front": "die Miete",
+    "back": "kira"
+  },
+  {
+    "front": "die Mitte",
+    "back": "orta, merkez"
+  },
+  {
+    "front": "die Mode",
+    "back": "moda"
+  },
+  {
+    "front": "die Musikgruppe",
+    "back": "müzik grubu"
+  },
+  {
+    "front": "die Musikschule",
+    "back": "müzik okulu, konservatuvar"
+  },
+  {
+    "front": "die Nachrichten",
+    "back": "haberler"
+  },
+  {
+    "front": "die Nähe",
+    "back": "yakınlık"
+  },
+  {
+    "front": "die Öffnungszeiten",
+    "back": "açılış saatleri"
+  },
+  {
+    "front": "die Papiere",
+    "back": "evraklar, belgeler"
+  },
+  {
+    "front": "die Pension",
+    "back": "pansiyon"
+  },
+  {
+    "front": "die Prüfung",
+    "back": "sınav"
+  },
+  {
+    "front": "die Reisetasche",
+    "back": "seyahat çantası"
+  },
+  {
+    "front": "die Richtung",
+    "back": "yön, istikamet, akım (sanat vb.)"
+  },
+  {
+    "front": "die S-Bahn",
+    "back": "banliyö treni"
+  },
+  {
+    "front": "die Schorle",
+    "back": "meyve suyu ve maden suyu karışımı"
+  },
+  {
+    "front": "die Sehenswürdigkeit",
+    "back": "görülmeye değer yer"
+  },
+  {
+    "front": "die Serie",
+    "back": "dizi"
+  },
+  {
+    "front": "die Sonnencreme",
+    "back": "güneş kremi"
+  },
+  {
+    "front": "die Spielregel",
+    "back": "oyun kuralı"
+  },
+  {
+    "front": "die Spülmaschine",
+    "back": "bulaşık makinesi"
+  },
+  {
+    "front": "die Stadtführung",
+    "back": "şehir turu"
+  },
+  {
+    "front": "die Süßigkeit",
+    "back": "şekerleme, tatlı"
+  },
+  {
+    "front": "die Tablette",
+    "back": "hap, tablet"
+  },
+  {
+    "front": "die Terrasse",
+    "back": "teras"
+  },
+  {
+    "front": "die Traube",
+    "back": "üzüm"
+  },
+  {
+    "front": "die Überraschung",
+    "back": "sürpriz"
+  },
+  {
+    "front": "die Verabredung",
+    "back": "sözleşme, buluşma (sosyal)"
+  },
+  {
+    "front": "die Verspätung",
+    "back": "gecikme"
+  },
+  {
+    "front": "die Wahl",
+    "back": "seçim (politika), tercih"
+  },
+  {
+    "front": "die Waschmaschine",
+    "back": "çamaşır makinesi"
+  },
+  {
+    "front": "die Zeitschrift",
+    "back": "dergi"
+  },
+  {
+    "front": "die Ziffer",
+    "back": "rakam, sayı"
+  },
+  {
+    "front": "direkt",
+    "back": "direkt, doğrudan"
+  },
+  {
+    "front": "doof",
+    "back": "aptalca, salakça"
+  },
+  {
+    "front": "drucken",
+    "back": "yazdırmak, basmak"
+  },
+  {
+    "front": "drücken",
+    "back": "basmak, sıkıştırmak"
+  },
+  {
+    "front": "dumm",
+    "back": "aptal, salak, akılsız"
+  },
+  {
+    "front": "durch",
+    "back": "içinden, aracılığıyla, sayesinde"
+  },
+  {
+    "front": "dürfen",
+    "back": "izinli olmak, -ebilmek"
+  },
+  {
+    "front": "eben",
+    "back": "biraz önce, demin; işte, tam da; (Adjektiv: düz, yassı)"
+  },
+  {
+    "front": "ebenso",
+    "back": "aynı şekilde, keza, de/da"
+  },
+  {
+    "front": "echt",
+    "back": "gerçek, hakiki; gerçekten (Adverb)"
+  },
+  {
+    "front": "egal",
+    "back": "farketmez, önemsiz"
+  },
+  {
+    "front": "ehrlich",
+    "back": "dürüst"
+  },
+  {
+    "front": "eigentlich",
+    "back": "aslında"
+  },
+  {
+    "front": "einschlafen",
+    "back": "uykuya dalmak"
+  },
+  {
+    "front": "der Einwohner",
+    "back": "sakin, (bir yerde) oturan kimse; (çoğul) nüfus"
+  },
+  {
+    "front": "einzeln",
+    "back": "tek, tek başına; ayrı ayrı"
+  },
+  {
+    "front": "enden",
+    "back": "bitmek, sona ermek"
+  },
+  {
+    "front": "endlich",
+    "back": "sonunda, nihayet"
+  },
+  {
+    "front": "eng",
+    "back": "dar"
+  },
+  {
+    "front": "enthalten",
+    "back": "içermek, kapsamak"
+  },
+  {
+    "front": "entspannt",
+    "back": "rahatlamış, gevşemiş, sakin"
+  },
+  {
+    "front": "entweder",
+    "back": "ya"
+  },
+  {
+    "front": "entweder ... oder",
+    "back": "ya ... ya da"
+  },
+  {
+    "front": "die Erdbeere",
+    "back": "çilek"
+  },
+  {
+    "front": "das Erdgeschoss",
+    "back": "zemin kat, giriş katı"
+  },
+  {
+    "front": "erhalten",
+    "back": "almak, elde etmek"
+  },
+  {
+    "front": "erholen",
+    "back": "dinlenmek, iyileşmek (sich erholen)"
+  },
+  {
+    "front": "erklären",
+    "back": "açıklamak"
+  },
+  {
+    "front": "ernst",
+    "back": "ciddi"
+  },
+  {
+    "front": "erwachsen",
+    "back": "yetişkin"
+  },
+  {
+    "front": "der Essig",
+    "back": "sirke"
+  },
+  {
+    "front": "falls",
+    "back": "şayet, eğer"
+  },
+  {
+    "front": "faul",
+    "back": "tembel"
+  },
+  {
+    "front": "fehlen",
+    "back": "eksik olmak, bulunmamak; özlemek (Dativobjekt)"
+  },
+  {
+    "front": "fest",
+    "back": "sıkı, kesin"
+  },
+  {
+    "front": "flach",
+    "back": "düz, yassı; sığ; yüzeysel, basit"
+  },
+  {
+    "front": "der Flughafen",
+    "back": "havaalanı"
+  },
+  {
+    "front": "freihaben",
+    "back": "izinli olmak, boş olmak"
+  },
+  {
+    "front": "die Freude",
+    "back": "sevinç, neşe"
+  },
+  {
+    "front": "freundlich",
+    "back": "dostça, nazik, cana yakın"
+  },
+  {
+    "front": "der Frieden",
+    "back": "barış, huzur"
+  },
+  {
+    "front": "froh",
+    "back": "sevinçli"
+  },
+  {
+    "front": "die Frucht",
+    "back": "meyve; ürün, semere (mecazi)"
+  },
+  {
+    "front": "früher",
+    "back": "eskiden, önceden"
+  },
+  {
+    "front": "fühlen",
+    "back": "hissetmek; dokunmak"
+  },
+  {
+    "front": "für immer",
+    "back": "sonsuza kadar, ebediyen"
+  },
+  {
+    "front": "der Gedanke",
+    "back": "düşünce, fikir"
+  },
+  {
+    "front": "gefrieren",
+    "back": "donmak"
+  },
+  {
+    "front": "das Gefühl",
+    "back": "duygu, his"
+  },
+  {
+    "front": "gehören",
+    "back": "ait olmak"
+  },
+  {
+    "front": "gemeinsam",
+    "back": "ortak, birlikte"
+  },
+  {
+    "front": "gemütlich",
+    "back": "rahat, konforlu"
+  },
+  {
+    "front": "genau",
+    "back": "tam olarak, aynen"
+  },
+  {
+    "front": "genauso",
+    "back": "aynı şekilde, tıpkı"
+  },
+  {
+    "front": "genügend",
+    "back": "yeterli, kafi"
+  },
+  {
+    "front": "das Gepäck",
+    "back": "bagaj"
+  },
+  {
+    "front": "das Geräusch",
+    "back": "ses, gürültü"
+  },
+  {
+    "front": "das Gericht",
+    "back": "yemek (tabak), mahkeme"
+  },
+  {
+    "front": "die Gesellschaft",
+    "back": "toplum; şirket; topluluk, dernek"
+  },
+  {
+    "front": "gesund",
+    "back": "sağlıklı"
+  },
+  {
+    "front": "das Gewitter",
+    "back": "fırtına"
+  },
+  {
+    "front": "gießen",
+    "back": "sulamak, dökmek"
+  },
+  {
+    "front": "glatt",
+    "back": "pürüzsüz, düz"
+  },
+  {
+    "front": "glauben",
+    "back": "inanmak, sanmak"
+  },
+  {
+    "front": "grillen",
+    "back": "ızgara yapmak"
+  },
+  {
+    "front": "großartig",
+    "back": "harika, muhteşem"
+  },
+  {
+    "front": "günstig",
+    "back": "uygun fiyatlı"
+  },
+  {
+    "front": "der Gurt",
+    "back": "kemer"
+  },
+  {
+    "front": "der Gürtel",
+    "back": "kemer"
+  },
+  {
+    "front": "der Hammer",
+    "back": "çekiç; (ugs.) harika bir şey"
+  },
+  {
+    "front": "handeln",
+    "back": "hareket etmek, davranmak; ticaret yapmak; (konu) olmak"
+  },
+  {
+    "front": "das Handtuch",
+    "back": "havlu, el havlusu"
+  },
+  {
+    "front": "hängen",
+    "back": "asılı olmak, asmak; (mecazi) birine/bir şeye çok bağlı olmak"
+  },
+  {
+    "front": "hässlich",
+    "back": "çirkin"
+  },
+  {
+    "front": "heben",
+    "back": "kaldırmak, yükseltmek"
+  },
+  {
+    "front": "heizen",
+    "back": "ısıtmak"
+  },
+  {
+    "front": "herrlich",
+    "back": "harika, muhteşem, enfes"
+  },
+  {
+    "front": "herstellen",
+    "back": "üretmek, imal etmek"
+  },
+  {
+    "front": "hinfallen",
+    "back": "yere düşmek, devrilmek"
+  },
+  {
+    "front": "hoffentlich",
+    "back": "umarım"
+  },
+  {
+    "front": "höflich",
+    "back": "kibar, nazik"
+  },
+  {
+    "front": "das Holz",
+    "back": "tahta, ahşap"
+  },
+  {
+    "front": "husten",
+    "back": "öksürmek"
+  },
+  {
+    "front": "interessieren",
+    "back": "ilgi duymak, ilgilendirmek"
+  },
+  {
+    "front": "die Jahreszeit",
+    "back": "mevsim"
+  },
+  {
+    "front": "die Kantine",
+    "back": "kantin, yemekhane"
+  },
+  {
+    "front": "der Kassenzettel",
+    "back": "kasa fişi"
+  },
+  {
+    "front": "klappen",
+    "back": "uymak, tıkırında gitmek, yolunda gitmek"
+  },
+  {
+    "front": "klettern",
+    "back": "tırmanmak"
+  },
+  {
+    "front": "klug",
+    "back": "akıllı, zeki, bilge"
+  },
+  {
+    "front": "die Kneipe",
+    "back": "meyhane, birahane"
+  },
+  {
+    "front": "kommunizieren",
+    "back": "iletişim kurmak"
+  },
+  {
+    "front": "der Korb",
+    "back": "sepet"
+  },
+  {
+    "front": "korrigieren",
+    "back": "düzeltmek"
+  },
+  {
+    "front": "kostenlos",
+    "back": "ücretsiz, bedava"
+  },
+  {
+    "front": "die Kraft",
+    "back": "güç, kuvvet, enerji"
+  },
+  {
+    "front": "kriegen",
+    "back": "almak, elde etmek"
+  },
+  {
+    "front": "kroatisch",
+    "back": "Hırvat, Hırvatça"
+  },
+  {
+    "front": "der Kunde",
+    "back": "müşteri"
+  },
+  {
+    "front": "langweilig",
+    "back": "sıkıcı"
+  },
+  {
+    "front": "die Laune",
+    "back": "keyif, neşe, ruh hali"
+  },
+  {
+    "front": "leihen",
+    "back": "ödünç vermek/almak"
+  },
+  {
+    "front": "letzt",
+    "back": "son, geçen"
+  },
+  {
+    "front": "loben",
+    "back": "övmek, methetmek"
+  },
+  {
+    "front": "lösen",
+    "back": "çözmek (sorun, bilmece); gevşetmek"
+  },
+  {
+    "front": "der Löwe",
+    "back": "aslan"
+  },
+  {
+    "front": "lügen",
+    "back": "yalan söylemek"
+  },
+  {
+    "front": "meinen",
+    "back": "düşünmek, kastetmek"
+  },
+  {
+    "front": "melden",
+    "back": "bildirmek, haber vermek"
+  },
+  {
+    "front": "die Menge",
+    "back": "miktar, kalabalık"
+  },
+  {
+    "front": "die Metzgerei",
+    "back": "kasap dükkanı"
+  },
+  {
+    "front": "mieten",
+    "back": "kiralamak"
+  },
+  {
+    "front": "miteinander",
+    "back": "birlikte, beraber, karşılıklı olarak"
+  },
+  {
+    "front": "mitmachen",
+    "back": "katılmak"
+  },
+  {
+    "front": "mitnehmen",
+    "back": "yanına almak, beraberinde götürmek"
+  },
+  {
+    "front": "der Nebel",
+    "back": "sis"
+  },
+  {
+    "front": "neblig",
+    "back": "sisli"
+  },
+  {
+    "front": "nennen",
+    "back": "adlandırmak"
+  },
+  {
+    "front": "niedlich",
+    "back": "sevimli, şirin"
+  },
+  {
+    "front": "niedrig",
+    "back": "alçak, düşük"
+  },
+  {
+    "front": "der Norden",
+    "back": "kuzey"
+  },
+  {
+    "front": "notieren",
+    "back": "not etmek"
+  },
+  {
+    "front": "notwendig",
+    "back": "gerekli, zorunlu"
+  },
+  {
+    "front": "die Olive",
+    "back": "zeytin"
+  },
+  {
+    "front": "online",
+    "back": "çevrimiçi"
+  },
+  {
+    "front": "der Osten",
+    "back": "doğu"
+  },
+  {
+    "front": "packen",
+    "back": "paketlemek, toplamak"
+  },
+  {
+    "front": "passieren",
+    "back": "olmak, meydana gelmek"
+  },
+  {
+    "front": "perfekt",
+    "back": "mükemmel, harika"
+  },
+  {
+    "front": "plötzlich",
+    "back": "aniden, birdenbire"
+  },
+  {
+    "front": "praktisch",
+    "back": "pratik, kullanışlı"
+  },
+  {
+    "front": "pro Woche",
+    "back": "haftada bir"
+  },
+  {
+    "front": "pusten",
+    "back": "üflemek"
+  },
+  {
+    "front": "rauchen",
+    "back": "sigara içmek, tütmek"
+  },
+  {
+    "front": "die Region",
+    "back": "bölge, yöre"
+  },
+  {
+    "front": "reichen",
+    "back": "yeterli olmak, uzatmak (geben)"
+  },
+  {
+    "front": "die Reihe",
+    "back": "sıra, dizi, kuyruk"
+  },
+  {
+    "front": "reinigen",
+    "back": "temizlemek, arıtmak"
+  },
+  {
+    "front": "rennen",
+    "back": "koşmak (hızlıca)"
+  },
+  {
+    "front": "riechen",
+    "back": "kokmak, koklamak"
+  },
+  {
+    "front": "riesig",
+    "back": "kocaman, devasa"
+  },
+  {
+    "front": "ruhig",
+    "back": "sakin, sessiz"
+  },
+  {
+    "front": "die Sahne",
+    "back": "kaymak, krema"
+  },
+  {
+    "front": "sammeln",
+    "back": "toplamak, biriktirmek"
+  },
+  {
+    "front": "satt",
+    "back": "tok, doymuş"
+  },
+  {
+    "front": "saubermachen",
+    "back": "temizlemek"
+  },
+  {
+    "front": "scharf",
+    "back": "acı, keskin"
+  },
+  {
+    "front": "die Scheibe",
+    "back": "dilim; cam"
+  },
+  {
+    "front": "die Schere",
+    "back": "makas"
+  },
+  {
+    "front": "der Schinken",
+    "back": "jambon"
+  },
+  {
+    "front": "schlank",
+    "back": "zayıf, ince"
+  },
+  {
+    "front": "schließen",
+    "back": "kapatmak"
+  },
+  {
+    "front": "schmelzen",
+    "back": "erimek"
+  },
+  {
+    "front": "schrecklich",
+    "back": "korkunç, berbat"
+  },
+  {
+    "front": "schwach",
+    "back": "zayıf, güçsüz"
+  },
+  {
+    "front": "die Seife",
+    "back": "sabun"
+  },
+  {
+    "front": "selbst",
+    "back": "kendi, bizzat; hatta"
+  },
+  {
+    "front": "der Sessel",
+    "back": "koltuk"
+  },
+  {
+    "front": "shoppen",
+    "back": "alışveriş yapmak"
+  },
+  {
+    "front": "sich entspannen",
+    "back": "rahatlamak, dinlenmek"
+  },
+  {
+    "front": "sicher",
+    "back": "emin, güvenli, kesinlikle"
+  },
+  {
+    "front": "sich kümmern",
+    "back": "(birisiyle/bir şeyle) ilgilenmek, bakmak"
+  },
+  {
+    "front": "der Sinn",
+    "back": "anlam, mana; duyu; akıl, mantık"
+  },
+  {
+    "front": "sofort",
+    "back": "hemen, derhal"
+  },
+  {
+    "front": "sogar",
+    "back": "hatta, bile"
+  },
+  {
+    "front": "solche",
+    "back": "böyle, bunun gibi, bu tür"
+  },
+  {
+    "front": "sollen",
+    "back": "-meli, -malı (gereklilik, tavsiye)"
+  },
+  {
+    "front": "sondern",
+    "back": "aksine, bilakis"
+  },
+  {
+    "front": "sorgen",
+    "back": "endişelenmek, bakmak"
+  },
+  {
+    "front": "sortieren",
+    "back": "ayırmak, ayrıştırmak, düzenlemek, sınıflandırmak"
+  },
+  {
+    "front": "speichern",
+    "back": "kaydetmek"
+  },
+  {
+    "front": "spülen",
+    "back": "bulaşık yıkamak"
+  },
+  {
+    "front": "stehen",
+    "back": "yakışmak, durmak"
+  },
+  {
+    "front": "der Stiefel",
+    "back": "çizme, bot"
+  },
+  {
+    "front": "still",
+    "back": "sakin, durgun"
+  },
+  {
+    "front": "der Stock",
+    "back": "kat (bina); sopa, baston"
+  },
+  {
+    "front": "stolz",
+    "back": "gururlu"
+  },
+  {
+    "front": "die Strafe",
+    "back": "ceza"
+  },
+  {
+    "front": "der Strumpf",
+    "back": "çorap"
+  },
+  {
+    "front": "der Süden",
+    "back": "güney"
+  },
+  {
+    "front": "die Summe",
+    "back": "toplam, yekun; meblağ"
+  },
+  {
+    "front": "täglich",
+    "back": "günlük"
+  },
+  {
+    "front": "tatsächlich",
+    "back": "gerçekten, aslında, fiilen"
+  },
+  {
+    "front": "teilnehmen",
+    "back": "katılmak, iştirak etmek"
+  },
+  {
+    "front": "tief",
+    "back": "derin"
+  },
+  {
+    "front": "total",
+    "back": "tamamen, büsbütün"
+  },
+  {
+    "front": "trainieren",
+    "back": "antrenman yapmak"
+  },
+  {
+    "front": "die Träne",
+    "back": "gözyaşı"
+  },
+  {
+    "front": "die Traube",
+    "back": "üzüm"
+  },
+  {
+    "front": "die Treppe",
+    "back": "merdiven"
+  },
+  {
+    "front": "typisch",
+    "back": "tipik"
+  },
+  {
+    "front": "überall",
+    "back": "her yerde"
+  },
+  {
+    "front": "übernachten",
+    "back": "gecelemek"
+  },
+  {
+    "front": "überrascht",
+    "back": "şaşırmış, şaşkın"
+  },
+  {
+    "front": "übersetzen",
+    "back": "çevirmek, tercüme etmek"
+  },
+  {
+    "front": "übrigens",
+    "back": "bu arada, aklıma gelmişken"
+  },
+  {
+    "front": "umsteigen",
+    "back": "aktarma yapmak"
+  },
+  {
+    "front": "umtauschen",
+    "back": "değiştirmek (satın alınan bir şeyi)"
+  },
+  {
+    "front": "umziehen",
+    "back": "taşınmak"
+  },
+  {
+    "front": "unhöflich",
+    "back": "kaba, nazik olmayan"
+  },
+  {
+    "front": "unterstützen",
+    "back": "desteklemek, yardım etmek, arka çıkmak"
+  },
+  {
+    "front": "verbringen",
+    "back": "geçirmek (zaman)"
+  },
+  {
+    "front": "verdienen",
+    "back": "kazanmak (para), hak etmek"
+  },
+  {
+    "front": "vergessen",
+    "back": "unutmak"
+  },
+  {
+    "front": "verletzt",
+    "back": "yaralı, incinmiş"
+  },
+  {
+    "front": "vermieten",
+    "back": "kiraya vermek"
+  },
+  {
+    "front": "vermissen",
+    "back": "özlemek"
+  },
+  {
+    "front": "verpassen",
+    "back": "kaçırmak"
+  },
+  {
+    "front": "verschicken",
+    "back": "göndermek, yollamak"
+  },
+  {
+    "front": "verschwinden",
+    "back": "ortadan kaybolmak, yok olmak"
+  },
+  {
+    "front": "versprechen",
+    "back": "söz vermek, vaat etmek; (sich) yanlış telaffuz etmek, dil sürçmesi"
+  },
+  {
+    "front": "verstecken",
+    "back": "saklamak, gizlemek"
+  },
+  {
+    "front": "versuchen",
+    "back": "denemek"
+  },
+  {
+    "front": "viel zu",
+    "back": "çok fazla, aşırı"
+  },
+  {
+    "front": "die Vorbereitung",
+    "back": "hazırlık"
+  },
+  {
+    "front": "vorhaben",
+    "back": "planlamak, niyetinde olmak, tasarlamak"
+  },
+  {
+    "front": "vorher",
+    "back": "önceden"
+  },
+  {
+    "front": "vorkommen",
+    "back": "var olmak, bulunmak/ cereyan etmek"
+  },
+  {
+    "front": "der Vorschlag",
+    "back": "teklif, öneri"
+  },
+  {
+    "front": "vorschlagen",
+    "back": "teklif etmek, önermek"
+  },
+  {
+    "front": "vorstellen",
+    "back": "tanıtmak, hayal etmek, göz önüne getirmek"
+  },
+  {
+    "front": "die Vorstellung",
+    "back": "tanıtım, tanıştırma; fikir, düşünce, tasavvur; (tiyatro vb.) gösteri, temsil"
+  },
+  {
+    "front": "wachsen",
+    "back": "büyümek, yetişmek; artmak"
+  },
+  {
+    "front": "wahrscheinlich",
+    "back": "olası, muhtemel; muhtemelen (Adverb)"
+  },
+  {
+    "front": "wechseln",
+    "back": "değiştirmek"
+  },
+  {
+    "front": "wecken",
+    "back": "uyandırmak"
+  },
+  {
+    "front": "weder ... noch",
+    "back": "ne ... ne de"
+  },
+  {
+    "front": "wegwerfen",
+    "back": "çöpe atmak, atmak"
+  },
+  {
+    "front": "wehtun",
+    "back": "acımak, ağrımak"
+  },
+  {
+    "front": "weit",
+    "back": "geniş, bol, uzak"
+  },
+  {
+    "front": "die Werbung",
+    "back": "reklam, tanıtım"
+  },
+  {
+    "front": "werfen",
+    "back": "atmak, fırlatmak"
+  },
+  {
+    "front": "der Westen",
+    "back": "batı"
+  },
+  {
+    "front": "wiederholen",
+    "back": "tekrar etmek"
+  },
+  {
+    "front": "wirklich",
+    "back": "gerçekten"
+  },
+  {
+    "front": "wischen",
+    "back": "silmek, toz almak"
+  },
+  {
+    "front": "der Witz",
+    "back": "şaka, espri, fıkra"
+  },
+  {
+    "front": "wohlfühlen",
+    "back": "(sich) kendini iyi hissetmek, rahat etmek"
+  },
+  {
+    "front": "wütend",
+    "back": "öfkeli, kızgın"
+  },
+  {
+    "front": "zeichnen",
+    "back": "çizmek"
+  },
+  {
+    "front": "das Zelt",
+    "back": "çadır"
+  },
+  {
+    "front": "ziehen",
+    "back": "çekmek, taşınmak"
+  },
+  {
+    "front": "das Ziel",
+    "back": "hedef, amaç, gaye; varış yeri"
+  },
+  {
+    "front": "ziemlich",
+    "back": "epeyce, oldukça"
+  },
+  {
+    "front": "zum Schluss",
+    "back": "son olarak, sonda"
+  },
+  {
+    "front": "zunehmen",
+    "back": "artmak/kilo almak"
+  },
+  {
+    "front": "zuordnen",
+    "back": "eşleştirmek"
+  },
+  {
+    "front": "zurückfahren",
+    "back": "geri dönmek"
+  },
+  {
+    "front": "zurückkehren",
+    "back": "geri dönmek"
+  },
+  {
+    "front": "zurückschicken",
+    "back": "geri göndermek"
+  },
+  {
+    "front": "die Zutat",
+    "back": "malzeme, içerik (yemek vb.)"
+  }
+]

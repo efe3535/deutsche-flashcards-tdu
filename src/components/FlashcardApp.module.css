@@ -1,0 +1,659 @@
+.root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 40px;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.logoW {
+  color: var(--accent);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.badge {
+  background: var(--accent);
+  color: #0e0e10;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  padding: 4px 10px;
+  border-radius: 100px;
+}
+
+.count {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+/* ── Level Tabs ── */
+.levelTabs {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.levelTab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  padding: 14px 30px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.levelTab:hover:not(.levelTabDisabled) {
+  background: var(--surface2);
+  color: var(--text);
+  border-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-1px);
+}
+
+.levelTab:active:not(.levelTabDisabled) {
+  transform: translateY(0);
+}
+
+.levelTabActive {
+  background: var(--accent) !important;
+  border-color: transparent !important;
+  color: #0e0e10 !important;
+}
+
+.levelTabActive:hover {
+  background: #d4f560 !important;
+}
+
+.levelTabDisabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.soon {
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+  font-family: 'DM Mono', monospace;
+}
+
+/* ── Progress ── */
+.progressTrack {
+  height: 2px;
+  background: var(--border);
+  width: 100%;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Main ── */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px 60px;
+  gap: 32px;
+}
+
+/* ── Counter ── */
+.counter {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-family: 'DM Mono', monospace;
+}
+
+.counterCurrent {
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.counterSep {
+  font-size: 1rem;
+  color: var(--border);
+}
+
+.counterTotal {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+/* ── Card Scene ── */
+.cardScene {
+  width: var(--card-w);
+  height: var(--card-h);
+  perspective: 1200px;
+  cursor: pointer;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  max-width: 90vw;
+}
+
+.cardVisible {
+  opacity: 1;
+  transform: translateX(0) scale(1);
+}
+
+.cardHidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.slideOutLeft {
+  transform: translateX(-40px) scale(0.97);
+}
+
+.slideOutRight {
+  transform: translateX(40px) scale(0.97);
+}
+
+/* ── Card ── */
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+}
+
+.cardFlipped {
+  transform: rotateY(180deg);
+}
+
+.cardFront,
+.cardBack {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 16px;
+  border: 1px solid var(--border);
+  transition: border-color 0.2s;
+}
+
+.cardFront {
+  background: var(--surface);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.cardFront:hover {
+  border-color: rgba(200, 240, 74, 0.3);
+}
+
+.cardBack {
+  background: var(--surface2);
+  transform: rotateY(180deg);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  border-color: rgba(110, 231, 183, 0.2);
+}
+
+.cardLabel {
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-family: 'DM Mono', monospace;
+}
+
+.cardWord {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 700;
+  color: var(--text);
+  text-align: center;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.cardTranslation {
+  font-family: 'DM Mono', monospace;
+  font-size: clamp(0.95rem, 2.5vw, 1.15rem);
+  color: var(--accent2);
+  text-align: center;
+  line-height: 1.6;
+  font-weight: 300;
+  max-width: 440px;
+}
+
+.cardHint {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  margin-top: 8px;
+}
+
+.hintIcon {
+  font-size: 0.8rem;
+}
+
+/* ── Controls ── */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  padding: 12px 22px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navBtn:hover {
+  background: var(--surface2);
+  color: var(--text);
+  border-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-1px);
+}
+
+.navBtn:active {
+  transform: translateY(0);
+}
+
+.shuffleBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  border: none;
+  color: #0e0e10;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  padding: 12px 24px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.shuffleBtn:hover {
+  background: #d4f560;
+  transform: translateY(-1px);
+}
+
+.shuffleBtn:active {
+  transform: translateY(0);
+}
+
+/* ── Key Hint (legacy) ── */
+.keyHint {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+  opacity: 0.6;
+}
+
+/* ── Empty state ── */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  opacity: 0.5;
+}
+
+.emptyLevel {
+  font-family: 'DM Mono', monospace;
+  font-size: 3rem;
+  color: var(--text-muted);
+}
+
+.emptyText {
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.emptySubtext {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ── Header right cluster ── */
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* ── Unknown filter button ── */
+.unknownFilterBtn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  padding: 10px 20px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.unknownFilterBtn:hover {
+  background: var(--surface2);
+  color: var(--text);
+  border-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-1px);
+}
+
+.unknownFilterBtnActive {
+  background: #3a1a1a !important;
+  border-color: rgba(248, 113, 113, 0.4) !important;
+  color: #f87171 !important;
+}
+
+.unknownBadge {
+  background: #f87171;
+  color: #1a0a0a;
+  font-size: 0.65rem;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 5px;
+}
+
+/* ── Card wrapper (for feedback overlay) ── */
+.cardWrapper {
+  position: relative;
+  width: var(--card-w);
+  max-width: 90vw;
+}
+
+/* ── Feedback badge ── */
+.feedbackBadge {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  z-index: 10;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 6px 14px;
+  border-radius: 100px;
+  pointer-events: none;
+  animation: feedbackPop 0.6s ease forwards;
+}
+
+.feedbackKnown {
+  background: rgba(110, 231, 183, 0.15);
+  border: 1px solid rgba(110, 231, 183, 0.4);
+  color: #6ee7b7;
+}
+
+.feedbackUnknown {
+  background: rgba(248, 113, 113, 0.15);
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  color: #f87171;
+}
+
+@keyframes feedbackPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.85) translateY(-4px);
+  }
+
+  20% {
+    opacity: 1;
+    transform: scale(1.05) translateY(0);
+  }
+
+  70% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1) translateY(-6px);
+  }
+}
+
+/* ── Unknown tag on card ── */
+.unknownTag {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.1);
+  border: 1px solid rgba(248, 113, 113, 0.25);
+  padding: 3px 10px;
+  border-radius: 100px;
+}
+
+/* ── Mark controls ── */
+.markControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.markUnknownBtn,
+.markKnownBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  padding: 12px 22px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid;
+}
+
+.markUnknownBtn {
+  background: rgba(248, 113, 113, 0.08);
+  border-color: rgba(248, 113, 113, 0.3);
+  color: #f87171;
+}
+
+.markUnknownBtn:hover {
+  background: rgba(248, 113, 113, 0.18);
+  border-color: rgba(248, 113, 113, 0.5);
+  transform: translateY(-1px);
+}
+
+.markKnownBtn {
+  background: rgba(110, 231, 183, 0.08);
+  border-color: rgba(110, 231, 183, 0.3);
+  color: #6ee7b7;
+}
+
+.markKnownBtn:hover {
+  background: rgba(110, 231, 183, 0.18);
+  border-color: rgba(110, 231, 183, 0.5);
+  transform: translateY(-1px);
+}
+
+.markUnknownBtn:active,
+.markKnownBtn:active {
+  transform: translateY(0);
+}
+
+.kbdKey {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  padding: 1px 7px;
+  border-radius: 5px;
+  font-style: normal;
+  line-height: 1.6;
+}
+
+/* ── Keyboard legend ── */
+.keyLegend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.keyItem {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  opacity: 0.6;
+}
+
+.keyDivider {
+  color: var(--border);
+  font-size: 0.8rem;
+  opacity: 0.5;
+}
+
+.kbd {
+  display: inline-block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  font-style: normal;
+}
+
+/* ── Loading ── */
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.loadingDot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+.loadingDot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loadingDot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .header {
+    padding: 20px 24px;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .levelTabs {
+    gap: 8px;
+  }
+
+  .levelTab {
+    padding: 10px 18px;
+    font-size: 0.78rem;
+  }
+
+  .cardFront,
+  .cardBack {
+    padding: 28px 24px;
+  }
+
+  .controls {
+    gap: 10px;
+  }
+
+  .navBtn,
+  .shuffleBtn {
+    padding: 10px 16px;
+    font-size: 0.72rem;
+  }
+}
